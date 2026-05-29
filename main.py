@@ -73,3 +73,6 @@ def trending_movies():
     ).limit(10).all()
 
     return movies
+
+
+#test for commit
